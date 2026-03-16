@@ -1,0 +1,23 @@
+[project]
+name = "brehun"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "aiogram>=3.23.0",
+    "alembic>=1.17.2",
+    "asyncpg>=0.31.0",
+    "greenlet>=3.3.0",
+    "ollama>=0.6.1",
+    "sqlalchemy>=2.0.45",
+]
+
+[tool.ruff]
+line-length = 80
+exclude = [".venv", "venv"]
+
+[tool.ruff.lint]
+extend-ignore = [
+    "F821",  # Disable checks for annotated SQLAlchemy relations 
+]
